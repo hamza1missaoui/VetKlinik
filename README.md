@@ -1,16 +1,16 @@
-\# Veteriner Kliniği Randevu ve Hasta Takip Sistemi
+ Veteriner Kliniği Randevu ve Hasta Takip Sistemi
 
 
 
-\- \*\*Öğrenci No: G213210579
+Öğrenci No: G213210579
 
-\- \*\*Ad Soyad: Hamza Missaoui
+Ad Soyad: Hamza Missaoui
 
-\- \*\*Ders Grubu:2. Öğretim A
+Ders Grubu:2. Öğretim A
 
-\- \*\*GitHub:\*\* https://github.com/hamza1missaoui/VetKlinik
+GitHub: https://github.com/hamza1missaoui/VetKlinik
 
-\## Proje Hakkında
+ Proje Hakkında
 
 ASP.NET Core MVC ile geliştirilen; veteriner kliniklerinin hizmet, hekim,
 
@@ -20,7 +20,7 @@ REST API ve yapay zekâ asistanları için MCP sunucusu içerir.
 
 
 
-\## Teknolojiler
+ Teknolojiler
 
 ASP.NET Core MVC (.NET 10), EF Core (Code First), SQLite, Identity,
 
@@ -28,7 +28,7 @@ Bootstrap 5, jQuery, ModelContextProtocol.AspNetCore
 
 
 
-> Rapor (ER diyagramı, ekran görüntüleri, API ve MCP örnekleri) proje
+ Rapor (ER diyagramı, ekran görüntüleri, API ve MCP örnekleri) proje
 
-> tamamlandıkça bu dosyaya eklenecektir.
+ tamamlandıkça bu dosyaya eklenecektir.
 
